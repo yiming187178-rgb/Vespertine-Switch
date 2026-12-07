@@ -1,0 +1,839 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "Bundle display name",
+      "shouldTranslate": false
+    },
+    "CFBundleName": {
+      "comment": "Bundle name",
+      "shouldTranslate": false
+    },
+    "NSHumanReadableCopyright": {
+      "comment": "Copyright (human-readable)",
+      "localizations": {
+        "am": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 የVespertine አበርካቾች። በGNU GPL ስሪት 3 ወይም ከዚያ በኋላ ባለ ስሪት ስር የሚሰራጭ ነፃ ሶፍትዌር።"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 المساهمون في Vespertine. برنامج حر مرخّص بموجب GNU GPL، الإصدار 3 أو أحدث."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine-এর অবদানকারীরা। GNU GPL, সংস্করণ 3 বা পরবর্তী সংস্করণের অধীনে মুক্ত সফটওয়্যার।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 přispěvatelé projektu Vespertine. Svobodný software šířený pod licencí GNU GPL verze 3 nebo novější."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine-bidragydere. Fri software under GNU GPL, version 3 eller nyere."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine-Mitwirkende. Freie Software unter der GNU GPL, Version 3 oder neuer."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Συντελεστές του Vespertine. Ελεύθερο λογισμικό υπό την άδεια GNU GPL, έκδοση 3 ή νεότερη."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine contributors. Free software under the GNU GPL, version 3 or later."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 colaboradores de Vespertine. Software libre bajo la GNU GPL, versión 3 o posterior."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 مشارکت‌کنندگان Vespertine. نرم‌افزار آزاد تحت GNU GPL، نسخهٔ 3 یا بالاتر."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertinen kehittäjät. Vapaa ohjelmisto, GNU GPL -lisenssin versio 3 tai uudempi."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Mga kontribyutor ng Vespertine. Malayang software sa ilalim ng GNU GPL, bersyon 3 o mas bago."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Les contributeurs de Vespertine. Logiciel libre distribué sous licence GNU GPL, version 3 ou ultérieure."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine ના યોગદાનકર્તાઓ. GNU GPL, આવૃત્તિ 3 અથવા પછીની આવૃત્તિ હેઠળ મુક્ત સૉફ્ટવેર."
+          }
+        },
+        "ha": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Masu ba da gudummawa ga Vespertine. Manhaja ta ’yanci a ƙarƙashin GNU GPL, siga ta 3 ko wadda ta biyo baya."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 התורמים ל־Vespertine. תוכנה חופשית בכפוף לרישיון GNU GPL, גרסה 3 ואילך."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine के योगदानकर्ता। GNU GPL, संस्करण 3 या बाद के संस्करण के अंतर्गत मुक्त सॉफ़्टवेयर।"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 A Vespertine közreműködői. Szabad szoftver a GNU GPL 3-as vagy újabb verziója alatt."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Kontributor Vespertine. Perangkat lunak bebas di bawah GNU GPL, versi 3 atau yang lebih baru."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Contributori di Vespertine. Software libero distribuito con licenza GNU GPL, versione 3 o successiva."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertineコントリビューター。GNU GPLバージョン3以降のもとで提供される自由ソフトウェアです。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine ಕೊಡುಗೆದಾರರು. GNU GPL, ಆವೃತ್ತಿ 3 ಅಥವಾ ನಂತರದ ಆವೃತ್ತಿಯ ಅಡಿಯಲ್ಲಿ ಮುಕ್ತ ತಂತ್ರಾಂಶ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine 기여자. GNU GPL 버전 3 이상에 따라 배포되는 자유 소프트웨어입니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine സംഭാവകർ. GNU GPL, പതിപ്പ് 3 അല്ലെങ്കിൽ പിന്നീടുള്ള പതിപ്പിന് കീഴിലുള്ള സ്വതന്ത്ര സോഫ്റ്റ്‌വെയർ."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine चे योगदानकर्ते. GNU GPL, आवृत्ती 3 किंवा त्यानंतरच्या आवृत्तीअंतर्गत मुक्त सॉफ्टवेअर."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Penyumbang Vespertine. Perisian bebas di bawah GNU GPL, versi 3 atau lebih baharu."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine-bidragsytere. Fri programvare under GNU GPL, versjon 3 eller nyere."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine-bijdragers. Vrije software onder de GNU GPL, versie 3 of later."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine ਦੇ ਯੋਗਦਾਨੀ। GNU GPL, ਸੰਸਕਰਨ 3 ਜਾਂ ਬਾਅਦ ਵਾਲੇ ਸੰਸਕਰਨ ਅਧੀਨ ਮੁਕਤ ਸਾਫ਼ਟਵੇਅਰ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Współtwórcy Vespertine. Wolne oprogramowanie na licencji GNU GPL w wersji 3 lub nowszej."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Colaboradores do Vespertine. Software livre sob a GNU GPL, versão 3 ou posterior."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Colaboradores do Vespertine. Software livre ao abrigo da GNU GPL, versão 3 ou posterior."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Contributorii Vespertine. Software liber distribuit sub licența GNU GPL, versiunea 3 sau ulterioară."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertines bidragsgivare. Fri programvara under GNU GPL, version 3 eller senare."
+          }
+        },
+        "sw": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Wachangiaji wa Vespertine. Programu huru chini ya GNU GPL, toleo la 3 au la baadaye."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine பங்களிப்பாளர்கள். GNU GPL, பதிப்பு 3 அல்லது அதற்குப் பிந்தைய பதிப்பின் கீழ் உள்ள கட்டற்ற மென்பொருள்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine కంట్రిబ్యూటర్‌లు. GNU GPL, వెర్షన్ 3 లేదా తదుపరి వెర్షన్ కింద స్వేచ్ఛా సాఫ్ట్‌వేర్."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 ผู้ร่วมพัฒนา Vespertine ซอฟต์แวร์เสรีภายใต้ GNU GPL เวอร์ชัน 3 ขึ้นไป"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine katkıda bulunanları. GNU GPL sürüm 3 veya sonrası kapsamında özgür yazılım."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Учасники проєкту Vespertine. Вільне програмне забезпечення за ліцензією GNU GPL версії 3 або новішої."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine کے معاونین۔ GNU GPL، ورژن 3 یا بعد کے ورژن کے تحت آزاد سافٹ ویئر۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Những người đóng góp cho Vespertine. Phần mềm tự do theo giấy phép GNU GPL, phiên bản 3 trở lên."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine 貢獻者。根據 GNU GPL 第 3 版或更新版本授權的自由軟件。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine 贡献者。依据 GNU GPL 第 3 版或更高版本授权的自由软件。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copyright © 2026 Vespertine 貢獻者。依據 GNU GPL 第 3 版或更新版本授權的自由軟體。"
+          }
+        }
+      }
+    },
+    "NSLocalNetworkUsageDescription": {
+      "comment": "Privacy - Local Network Usage Description",
+      "localizations": {
+        "am": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine እርስዎ ካከሏቸው የሙዚቃ አገልጋዮች እና የአውታረ መረብ ማጋሪያዎች ጋር በአውታረ መረብዎ ላይ ወይም በVPN በኩል ይገናኛል። ሪሞትን ካበሩ፣ ያጣመሯቸው ስልኮች እና አሳሾችም ሊቆጣጠሩት ይችላሉ። «የአውታረ መረብ ማጫወቻዎች»ን ወይም «የAirPlay ማጫወቻዎች»ን ካበሩ፣ በአውታረ መረብዎ ላይ ያሉ የአውታረ መረብ ማጫወቻዎችን እና የAirPlay ተቀባዮችን ያገኛል፣ የሚያጫውቱትን ሙዚቃም ይልክላቸዋል። “ከሌሎች መተግበሪያዎች ተቀበል”ን ካበሩ በአውታረ መረብዎ ላይ ያሉ መተግበሪያዎች ይህን Mac ማግኘትና እንዲያጫውት ሙዚቃ መላክ ይችላሉ።"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتصل Vespertine بخوادم الموسيقى ومشاركات الشبكة التي تضيفها، على شبكتك أو عبر VPN. وإذا شغّلت «التحكم عن بُعد»، يمكن للهواتف والمتصفحات التي تقرنها التحكم فيه أيضًا. وإذا شغّلت «مشغّلات الشبكة» أو «مشغّلات AirPlay»، فإنه يعثر على مشغّلات الشبكة ومستقبِلات AirPlay على شبكتك ويرسل إليها الموسيقى التي تشغّلها. إذا فعّلت «الاستقبال من تطبيقات أخرى»، يمكن للتطبيقات الموجودة على شبكتك العثور على هذا الـ Mac وإرسال الموسيقى إليه ليشغّلها."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনার যোগ করা মিউজিক সার্ভার ও নেটওয়ার্ক শেয়ারের সাথে Vespertine সংযোগ করে, আপনার নেটওয়ার্কে বা VPN-এর মাধ্যমে। রিমোট চালু করলে, আপনার পেয়ার করা ফোন ও ব্রাউজার থেকেও এটি নিয়ন্ত্রণ করা যায়। “নেটওয়ার্ক প্লেয়ার” বা “AirPlay প্লেয়ার” চালু করলে, এটি আপনার নেটওয়ার্কের নেটওয়ার্ক প্লেয়ার ও AirPlay রিসিভার খুঁজে নেয় এবং আপনি যে গান চালান তা সেগুলোতে পাঠায়। আপনি “অন্য অ্যাপ থেকে গ্রহণ করুন” চালু করলে আপনার নেটওয়ার্কের অ্যাপগুলো এই Mac খুঁজে পেতে পারে এবং চালানোর জন্য এতে গান পাঠাতে পারে।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine se připojuje k hudebním serverům a síťovým sdílením, která přidáte, ve vaší síti nebo přes VPN. Když zapnete Dálkové ovládání, mohou ho ovládat i telefony a prohlížeče, které spárujete. Když zapnete Síťové přehrávače nebo Přehrávače AirPlay, vyhledá síťové přehrávače a přijímače AirPlay ve vaší síti a posílá jim hudbu, kterou přehráváte. Pokud zapnete volbu „Přijímat z jiných aplikací“, mohou aplikace ve vaší síti tento Mac najít a posílat mu hudbu k přehrání."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine opretter forbindelse til de musikservere og netværksdelinger, du tilføjer, på dit netværk eller via VPN. Hvis du slår Fjernbetjening til, kan de telefoner og browsere, du parrer, også styre det. Hvis du slår Netværksafspillere eller AirPlay-afspillere til, finder det netværksafspillerne og AirPlay-modtagerne på dit netværk og sender dem den musik, du afspiller. Hvis du slår “Modtag fra andre apps” til, kan apps på dit netværk finde denne Mac og sende musik til den, som den afspiller."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine verbindet sich mit den Musikservern und Netzwerkfreigaben, die du hinzufügst – in deinem Netzwerk oder über ein VPN. Wenn du „Fernbedienung“ einschaltest, können es auch die Telefone und Browser steuern, die du koppelst. Wenn du „Netzwerkplayer“ oder „AirPlay-Player“ einschaltest, findet es die Netzwerkplayer und AirPlay-Empfänger in deinem Netzwerk und sendet ihnen die Musik, die du abspielst. Wenn du „Von anderen Apps empfangen“ einschaltest, können Apps in deinem Netzwerk diesen Mac finden und ihm Musik zum Abspielen senden."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Vespertine συνδέεται στους διακομιστές μουσικής και τους κοινόχρηστους φακέλους δικτύου που προσθέτετε, στο δίκτυό σας ή μέσω VPN. Αν ενεργοποιήσετε τον Τηλεχειρισμό, μπορούν να το ελέγχουν και τα τηλέφωνα και τα προγράμματα περιήγησης που αντιστοιχίζετε. Αν ενεργοποιήσετε τους «Δικτυακούς αναπαραγωγείς» ή τους «Αναπαραγωγείς AirPlay», βρίσκει τους δικτυακούς αναπαραγωγείς και τους δέκτες AirPlay στο δίκτυό σας και τους στέλνει τη μουσική που παίζετε. Αν ενεργοποιήσετε την «Λήψη από άλλες εφαρμογές», οι εφαρμογές του δικτύου σας μπορούν να βρουν αυτό το Mac και να του στείλουν μουσική για αναπαραγωγή."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine connects to the music servers and network shares you add, on your network or over a VPN. If you turn on Remote, the phones and browsers you pair can control it too. If you turn on Network Players or AirPlay Players, it finds the network players and AirPlay receivers on your network and sends them the music you play. If you turn on Receive from Other Apps, apps on your network can find this Mac and send it music to play."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine se conecta a los servidores de música y recursos compartidos de red que añadas, en tu red o a través de una VPN. Si activas Control remoto, los teléfonos y navegadores que enlaces también podrán controlarlo. Si activas Reproductores de red o Reproductores AirPlay, busca los reproductores de red y los receptores AirPlay de tu red y les envía la música que reproduces. Si activas «Recibir de otras apps», las apps de tu red pueden encontrar este Mac y enviarle música para que la reproduzca."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine به سرورهای موسیقی و اشتراک‌های شبکه‌ای که اضافه می‌کنید وصل می‌شود، در شبکهٔ شما یا از طریق VPN. اگر «کنترل از راه دور» را روشن کنید، تلفن‌ها و مرورگرهایی که جفت می‌کنید هم می‌توانند آن را کنترل کنند. اگر «پخش‌کننده‌های شبکه» یا «پخش‌کننده‌های AirPlay» را روشن کنید، پخش‌کننده‌های شبکه و گیرنده‌های AirPlay را در شبکهٔ شما پیدا می‌کند و موسیقی‌ای را که پخش می‌کنید برایشان می‌فرستد. اگر «دریافت از برنامه‌های دیگر» را روشن کنید، برنامه‌های شبکهٔ شما می‌توانند این Mac را پیدا کنند و برای پخش به آن موسیقی بفرستند."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine muodostaa yhteyden lisäämiisi musiikkipalvelimiin ja verkkojakoihin omassa verkossasi tai VPN:n kautta. Jos otat Kaukosäätimen käyttöön, myös pariliittämäsi puhelimet ja selaimet voivat ohjata sitä. Jos otat käyttöön Verkkosoittimet tai AirPlay-soittimet, se etsii verkossasi olevat verkkosoittimet ja AirPlay-vastaanottimet ja lähettää niihin toistamasi musiikin. Jos otat käyttöön asetuksen ”Vastaanota muista apeista”, verkossasi olevat apit voivat löytää tämän Macin ja lähettää sille musiikkia toistettavaksi."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumokonekta ang Vespertine sa mga music server at network share na idinagdag mo, sa network mo o sa pamamagitan ng VPN. Kapag binuksan mo ang Remote, makokontrol din ito ng mga phone at browser na ipinares mo. Kapag binuksan mo ang Mga Network Player o Mga AirPlay Player, hinahanap nito ang mga network player at AirPlay receiver sa network mo at ipinapadala sa kanila ang musikang pinatutugtog mo. Kapag in-on mo ang “Tumanggap mula sa Ibang App”, mahahanap ng mga app sa network mo ang Mac na ito at makakapagpadala sila rito ng musikang patutugtugin."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine se connecte aux serveurs de musique et aux partages réseau que vous ajoutez, sur votre réseau ou via un VPN. Si vous activez Télécommande, les téléphones et navigateurs que vous jumelez peuvent aussi le contrôler. Si vous activez Lecteurs réseau ou Lecteurs AirPlay, il trouve les lecteurs réseau et les récepteurs AirPlay de votre réseau et leur envoie la musique que vous écoutez. Si vous activez « Recevoir depuis d’autres apps », les apps de votre réseau peuvent trouver ce Mac et lui envoyer de la musique à lire."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine તમે ઉમેરેલા મ્યુઝિક સર્વર અને નેટવર્ક શેર સાથે તમારા નેટવર્ક પર અથવા VPN દ્વારા કનેક્ટ થાય છે. જો તમે રિમોટ ચાલુ કરો, તો તમે જોડેલા ફોન અને બ્રાઉઝર પણ તેને નિયંત્રિત કરી શકે છે. જો તમે નેટવર્ક પ્લેયર અથવા AirPlay પ્લેયર ચાલુ કરો, તો તે તમારા નેટવર્ક પરનાં નેટવર્ક પ્લેયર અને AirPlay રિસીવર શોધે છે અને તમે જે સંગીત વગાડો છો તે તેમને મોકલે છે. જો તમે “અન્ય ઍપમાંથી મેળવો” ચાલુ કરો, તો તમારા નેટવર્ક પરની ઍપ આ Mac ને શોધી શકે છે અને તેને વગાડવા માટે સંગીત મોકલી શકે છે."
+          }
+        },
+        "ha": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine yana haɗuwa da sabobin kiɗa da foldojin cibiyar sadarwa da kuka ƙara, a kan cibiyar sadarwarku ko ta VPN. Idan kun kunna Rimot, wayoyi da masu bincike da kuka haɗa su ma za su iya sarrafa shi. Idan kun kunna Masu Kunnawa na Cibiyar Sadarwa ko Masu Kunnawa na AirPlay, yana nemo masu kunnawa na cibiyar sadarwa da risivocin AirPlay da ke kan cibiyar sadarwarku kuma yana aika musu kiɗan da kuke kunnawa. Idan kuka kunna “Karɓa daga wasu manhajoji”, manhajojin da ke kan cibiyar sadarwarku za su iya nemo wannan Mac su aika mata kiɗa don ta kunna."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine מתחבר לשרתי המוזיקה ולשיתופי הרשת שהוספת, ברשת שלך או דרך VPN. אם תפעיל את „שלט רחוק”, גם הטלפונים והדפדפנים שתצמיד יוכלו לשלוט בו. אם תפעיל את „נגני רשת” או את „נגני AirPlay”, הוא ימצא את נגני הרשת ואת מקלטי AirPlay ברשת שלך וישלח אליהם את המוזיקה שאתה מנגן. אם מפעילים את ״קבלה מאפליקציות אחרות״, אפליקציות ברשת שלך יכולות למצוא את ה־Mac הזה ולשלוח אליו מוזיקה לניגון."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine आपके द्वारा जोड़े गए म्यूज़िक सर्वर और नेटवर्क शेयर से आपके नेटवर्क पर या VPN के ज़रिए कनेक्ट होता है। अगर आप रिमोट चालू करते हैं, तो आपके पेयर किए गए फ़ोन और ब्राउज़र भी इसे नियंत्रित कर सकते हैं। अगर आप नेटवर्क प्लेयर या AirPlay प्लेयर चालू करते हैं, तो यह आपके नेटवर्क पर मौजूद नेटवर्क प्लेयर और AirPlay रिसीवर खोजता है और आपका चलाया संगीत उन्हें भेजता है। अगर आप “अन्य ऐप से प्राप्त करें” चालू करते हैं, तो आपके नेटवर्क के ऐप इस Mac को खोज सकते हैं और इसे चलाने के लिए संगीत भेज सकते हैं।"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Vespertine csatlakozik az Ön által hozzáadott zeneszerverekhez és hálózati megosztásokhoz, a hálózatán vagy VPN-en keresztül. Ha bekapcsolja a Távirányítót, az Ön által párosított telefonok és böngészők is vezérelhetik. Ha bekapcsolja a Hálózati lejátszók vagy az AirPlay-lejátszók funkciót, megkeresi a hálózatán lévő hálózati lejátszókat és AirPlay-vevőket, és elküldi nekik az Ön által lejátszott zenét. Ha bekapcsolja a „Fogadás más appokból” beállítást, a hálózatán lévő appok megtalálhatják ezt a Macet, és zenét küldhetnek neki lejátszásra."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine terhubung ke server musik dan share jaringan yang Anda tambahkan, di jaringan Anda atau melalui VPN. Jika Anda menyalakan Kendali Jauh, ponsel dan browser yang Anda pasangkan juga dapat mengendalikannya. Jika Anda menyalakan Pemutar Jaringan atau Pemutar AirPlay, Vespertine menemukan pemutar jaringan dan receiver AirPlay di jaringan Anda dan mengirimkan musik yang Anda putar ke perangkat tersebut. Jika Anda menyalakan “Terima dari App Lain”, app di jaringan Anda dapat menemukan Mac ini dan mengirim musik untuk diputarnya."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine si connette ai server musicali e alle condivisioni di rete che aggiungi, sulla tua rete o tramite VPN. Se attivi Telecomando, anche i telefoni e i browser che abbini possono controllarlo. Se attivi Lettori di rete o Lettori AirPlay, trova i lettori di rete e i ricevitori AirPlay sulla tua rete e invia loro la musica che riproduci. Se attivi “Ricevi da altre app”, le app della tua rete possono trovare questo Mac e inviargli musica da riprodurre."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertineは、追加した音楽サーバやネットワーク共有に、ネットワーク上で、またはVPN経由で接続します。リモートをオンにすると、ペアリングしたスマートフォンやブラウザからも操作できます。「ネットワークプレーヤー」または「AirPlayプレーヤー」をオンにすると、ネットワーク上のネットワークプレーヤーやAirPlayレシーバーを検出し、再生する音楽をそれらに送信します。「ほかのアプリから受信」をオンにすると、ネットワーク上のアプリがこのMacを見つけて、再生する音楽を送信できるようになります。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನೀವು ಸೇರಿಸುವ ಮ್ಯೂಸಿಕ್ ಸರ್ವರ್‌ಗಳು ಮತ್ತು ನೆಟ್‌ವರ್ಕ್ ಶೇರ್‌ಗಳಿಗೆ Vespertine ನಿಮ್ಮ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಅಥವಾ VPN ಮೂಲಕ ಸಂಪರ್ಕಿಸುತ್ತದೆ. ನೀವು ರಿಮೋಟ್ ಆನ್ ಮಾಡಿದರೆ, ನೀವು ಜೋಡಿಸಿದ ಫೋನ್‌ಗಳು ಮತ್ತು ಬ್ರೌಸರ್‌ಗಳೂ ಇದನ್ನು ನಿಯಂತ್ರಿಸಬಹುದು. ನೀವು ನೆಟ್‌ವರ್ಕ್ ಪ್ಲೇಯರ್‌ಗಳು ಅಥವಾ AirPlay ಪ್ಲೇಯರ್‌ಗಳು ಆನ್ ಮಾಡಿದರೆ, ಇದು ನಿಮ್ಮ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರುವ ನೆಟ್‌ವರ್ಕ್ ಪ್ಲೇಯರ್‌ಗಳು ಮತ್ತು AirPlay ರಿಸೀವರ್‌ಗಳನ್ನು ಹುಡುಕಿ, ನೀವು ಪ್ಲೇ ಮಾಡುವ ಸಂಗೀತವನ್ನು ಅವುಗಳಿಗೆ ಕಳುಹಿಸುತ್ತದೆ. ನೀವು “ಇತರ ಆ್ಯಪ್‌ಗಳಿಂದ ಸ್ವೀಕರಿಸಿ” ಆನ್ ಮಾಡಿದರೆ, ನಿಮ್ಮ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರುವ ಆ್ಯಪ್‌ಗಳು ಈ Mac ಅನ್ನು ಹುಡುಕಿ, ಪ್ಲೇ ಮಾಡಲು ಅದಕ್ಕೆ ಸಂಗೀತ ಕಳುಹಿಸಬಹುದು."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine은 사용자가 추가한 음악 서버 및 네트워크 공유에 사용자의 네트워크 또는 VPN을 통해 연결합니다. 리모트를 켜면 페어링한 휴대폰과 브라우저에서도 제어할 수 있습니다. 네트워크 플레이어 또는 AirPlay 플레이어를 켜면 사용자의 네트워크에 있는 네트워크 플레이어와 AirPlay 리시버를 찾아 재생하는 음악을 전송합니다. ‘다른 앱에서 받기’을 켜면 네트워크에 있는 앱이 이 Mac을 찾아 재생할 음악을 보낼 수 있습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "നിങ്ങൾ ചേർക്കുന്ന മ്യൂസിക് സെർവറുകളിലേക്കും നെറ്റ്‌വർക്ക് ഷെയറുകളിലേക്കും നിങ്ങളുടെ നെറ്റ്‌വർക്കിലോ VPN വഴിയോ Vespertine കണക്റ്റ് ചെയ്യുന്നു. റിമോട്ട് ഓണാക്കിയാൽ, നിങ്ങൾ ജോടിയാക്കുന്ന ഫോണുകൾക്കും ബ്രൗസറുകൾക്കും ഇതിനെ നിയന്ത്രിക്കാനാകും. നെറ്റ്‌വർക്ക് പ്ലെയറുകൾ അല്ലെങ്കിൽ AirPlay പ്ലെയറുകൾ ഓണാക്കിയാൽ, ഇത് നിങ്ങളുടെ നെറ്റ്‌വർക്കിലെ നെറ്റ്‌വർക്ക് പ്ലെയറുകളെയും AirPlay റിസീവറുകളെയും കണ്ടെത്തി നിങ്ങൾ പ്ലേ ചെയ്യുന്ന സംഗീതം അവയിലേക്ക് അയയ്ക്കുന്നു. നിങ്ങൾ “മറ്റ് ആപ്പുകളിൽ നിന്ന് സ്വീകരിക്കുക” ഓണാക്കിയാൽ, നിങ്ങളുടെ നെറ്റ്‌വർക്കിലെ ആപ്പുകൾക്ക് ഈ Mac കണ്ടെത്താനും പ്ലേ ചെയ്യാൻ അതിലേക്ക് സംഗീതം അയയ്ക്കാനും കഴിയും."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुम्ही जोडलेल्या म्युझिक सर्व्हर आणि नेटवर्क शेअरशी Vespertine तुमच्या नेटवर्कवर किंवा VPN द्वारे कनेक्ट होते. तुम्ही रिमोट चालू केल्यास, तुम्ही जोडलेले फोन आणि ब्राउझरही ते नियंत्रित करू शकतात. तुम्ही नेटवर्क प्लेअर किंवा AirPlay प्लेअर चालू केल्यास, ते तुमच्या नेटवर्कवरील नेटवर्क प्लेअर आणि AirPlay रिसीव्हर शोधते आणि तुम्ही प्ले करत असलेले संगीत त्यांना पाठवते. तुम्ही “इतर ॲप्सकडून प्राप्त करा” सुरू केल्यास, तुमच्या नेटवर्कवरील ॲप्स हा Mac शोधू शकतात आणि प्ले करण्यासाठी त्याला संगीत पाठवू शकतात."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine menyambung ke pelayan muzik dan perkongsian rangkaian yang anda tambah, pada rangkaian anda atau melalui VPN. Jika anda menghidupkan Kawalan Jauh, telefon dan pelayar yang anda gandingkan juga boleh mengawalnya. Jika anda menghidupkan Pemain Rangkaian atau Pemain AirPlay, ia mencari pemain rangkaian dan penerima AirPlay pada rangkaian anda dan menghantar muzik yang anda mainkan kepadanya. Jika anda menghidupkan “Terima daripada App Lain”, app dalam rangkaian anda boleh mencari Mac ini dan menghantar muzik untuk dimainkannya."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine kobler til musikktjenerne og nettverksdelingene du legger til, på nettverket ditt eller via VPN. Hvis du slår på Fjernkontroll, kan også telefonene og nettleserne du parer, styre den. Hvis du slår på Nettverksspillere eller AirPlay-spillere, finner den nettverksspillerne og AirPlay-mottakerne på nettverket ditt og sender dem musikken du spiller. Hvis du slår på «Motta fra andre apper», kan apper på nettverket ditt finne denne Macen og sende musikk til den for avspilling."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine maakt verbinding met de muziekservers en netwerkshares die je toevoegt, op je netwerk of via een VPN. Als je Afstandsbediening aanzet, kunnen de telefoons en browsers die je koppelt het ook bedienen. Als je Netwerkspelers of AirPlay-spelers aanzet, zoekt het de netwerkspelers en AirPlay-ontvangers op je netwerk en stuurt het ze de muziek die je afspeelt. Als je ‘Ontvangen van andere apps’ aanzet, kunnen apps op je netwerk deze Mac vinden en er muziek naartoe sturen om af te spelen."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine ਤੁਹਾਡੇ ਵੱਲੋਂ ਸ਼ਾਮਲ ਕੀਤੇ ਮਿਊਜ਼ਿਕ ਸਰਵਰਾਂ ਅਤੇ ਨੈੱਟਵਰਕ ਸ਼ੇਅਰਾਂ ਨਾਲ ਤੁਹਾਡੇ ਨੈੱਟਵਰਕ ’ਤੇ ਜਾਂ VPN ਰਾਹੀਂ ਕਨੈਕਟ ਕਰਦਾ ਹੈ। ਜੇ ਤੁਸੀਂ ਰਿਮੋਟ ਚਾਲੂ ਕਰਦੇ ਹੋ, ਤਾਂ ਤੁਹਾਡੇ ਪੇਅਰ ਕੀਤੇ ਫ਼ੋਨ ਅਤੇ ਬ੍ਰਾਊਜ਼ਰ ਵੀ ਇਸਨੂੰ ਕੰਟਰੋਲ ਕਰ ਸਕਦੇ ਹਨ। ਜੇ ਤੁਸੀਂ ਨੈੱਟਵਰਕ ਪਲੇਅਰ ਜਾਂ AirPlay ਪਲੇਅਰ ਚਾਲੂ ਕਰਦੇ ਹੋ, ਤਾਂ ਇਹ ਤੁਹਾਡੇ ਨੈੱਟਵਰਕ ’ਤੇ ਨੈੱਟਵਰਕ ਪਲੇਅਰ ਅਤੇ AirPlay ਰਿਸੀਵਰ ਲੱਭਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡਾ ਚਲਾਇਆ ਸੰਗੀਤ ਉਹਨਾਂ ਨੂੰ ਭੇਜਦਾ ਹੈ। ਜੇ ਤੁਸੀਂ “ਹੋਰ ਐਪਾਂ ਤੋਂ ਪ੍ਰਾਪਤ ਕਰੋ” ਚਾਲੂ ਕਰਦੇ ਹੋ, ਤਾਂ ਤੁਹਾਡੇ ਨੈੱਟਵਰਕ ਦੀਆਂ ਐਪਾਂ ਇਸ Mac ਨੂੰ ਲੱਭ ਸਕਦੀਆਂ ਹਨ ਅਤੇ ਚਲਾਉਣ ਲਈ ਇਸਨੂੰ ਸੰਗੀਤ ਭੇਜ ਸਕਦੀਆਂ ਹਨ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine łączy się z dodanymi przez Ciebie serwerami muzyki i zasobami sieciowymi, w Twojej sieci lub przez VPN. Jeśli włączysz Pilota, sparowane przez Ciebie telefony i przeglądarki też będą mogły nim sterować. Jeśli włączysz Odtwarzacze sieciowe lub Odtwarzacze AirPlay, znajdzie odtwarzacze sieciowe i odbiorniki AirPlay w Twojej sieci i będzie wysyłać do nich odtwarzaną muzykę. Jeśli włączysz „Odbieraj z innych aplikacji”, aplikacje w Twojej sieci mogą znaleźć tego Maca i wysyłać mu muzykę do odtworzenia."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Vespertine se conecta aos servidores de música e compartilhamentos de rede que você adicionar, na sua rede ou por VPN. Se você ativar o Controle Remoto, os celulares e navegadores que você parear também poderão controlá-lo. Se você ativar Reprodutores de rede ou Reprodutores AirPlay, ele encontra os reprodutores de rede e os receptores AirPlay na sua rede e envia a eles a música que você toca. Se você ativar “Receber de outros apps”, os apps na sua rede podem encontrar este Mac e enviar música para ele tocar."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Vespertine liga-se aos servidores de música e às partilhas de rede que adicionar, na sua rede ou através de uma VPN. Se ativar o Controlo remoto, os telemóveis e navegadores que emparelhar também o poderão controlar. Se ativar Leitores de rede ou Leitores AirPlay, encontra os leitores de rede e os recetores AirPlay da sua rede e envia-lhes a música que reproduzir. Se ativar «Receber de outras apps», as apps da sua rede podem encontrar este Mac e enviar-lhe música para reproduzir."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine se conectează la serverele de muzică și partajările de rețea pe care le adăugați, în rețeaua dvs. sau prin VPN. Dacă activați Telecomandă, telefoanele și browserele pe care le asociați îl pot controla și ele. Dacă activați Playere de rețea sau Playere AirPlay, găsește playerele de rețea și receptoarele AirPlay din rețeaua dvs. și le trimite muzica pe care o redați. Dacă activați „Primire de la alte aplicații”, aplicațiile din rețeaua dvs. pot găsi acest Mac și îi pot trimite muzică pentru redare."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine ansluter till de musikservrar och nätverksresurser du lägger till, i ditt nätverk eller via VPN. Om du slår på Fjärrkontroll kan även telefonerna och webbläsarna du parkopplar styra det. Om du slår på Nätverksspelare eller AirPlay-spelare hittar det nätverksspelarna och AirPlay-mottagarna i ditt nätverk och skickar musiken du spelar till dem. Om du slår på ”Ta emot från andra appar” kan appar i ditt nätverk hitta den här Macen och skicka musik till den för uppspelning."
+          }
+        },
+        "sw": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine huunganisha kwenye seva za muziki na folda za mtandao unazoongeza, kwenye mtandao wako au kupitia VPN. Ukiwasha Rimoti, simu na vivinjari unavyooanisha vinaweza pia kuidhibiti. Ukiwasha Vichezaji vya Mtandao au Vichezaji vya AirPlay, hupata vichezaji vya mtandao na vipokezi vya AirPlay vilivyo kwenye mtandao wako na kuvitumia muziki unaocheza. Ukiwasha “Pokea kutoka kwa programu nyingine”, programu zilizo kwenye mtandao wako zinaweza kuipata Mac hii na kuitumia muziki ili iucheze."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நீங்கள் சேர்க்கும் இசை சர்வர்கள் மற்றும் நெட்வொர்க் பகிர்வுகளுடன் உங்கள் நெட்வொர்க்கில் அல்லது VPN மூலம் Vespertine இணைகிறது. ரிமோட்டை இயக்கினால், நீங்கள் இணைக்கும் ஃபோன்களும் பிரவுசர்களும் இதைக் கட்டுப்படுத்தலாம். நெட்வொர்க் பிளேயர்கள் அல்லது AirPlay பிளேயர்களை இயக்கினால், உங்கள் நெட்வொர்க்கில் உள்ள நெட்வொர்க் பிளேயர்களையும் AirPlay ரிசீவர்களையும் இது கண்டறிந்து, நீங்கள் இயக்கும் இசையை அவற்றுக்கு அனுப்பும். “பிற ஆப்ஸிலிருந்து பெறு” என்பதை ஆன் செய்தால், உங்கள் நெட்வொர்க்கில் உள்ள ஆப்ஸ் இந்த Mac-ஐக் கண்டறிந்து, இயக்குவதற்கான இசையை அதற்கு அனுப்ப முடியும்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీరు జోడించే మ్యూజిక్ సర్వర్‌లు, నెట్‌వర్క్ షేర్‌లకు Vespertine మీ నెట్‌వర్క్‌లో లేదా VPN ద్వారా కనెక్ట్ అవుతుంది. మీరు రిమోట్‌ను ఆన్ చేస్తే, మీరు జత చేసిన ఫోన్‌లు, బ్రౌజర్‌లు కూడా దీన్ని నియంత్రించగలవు. మీరు “నెట్‌వర్క్ ప్లేయర్‌లు” లేదా “AirPlay ప్లేయర్‌లు” ఆన్ చేస్తే, ఇది మీ నెట్‌వర్క్‌లోని నెట్‌వర్క్ ప్లేయర్‌లను, AirPlay రిసీవర్‌లను కనుగొని, మీరు ప్లే చేసే సంగీతాన్ని వాటికి పంపుతుంది. మీరు “ఇతర యాప్‌ల నుండి స్వీకరించు”ని ఆన్ చేస్తే, మీ నెట్‌వర్క్‌లోని యాప్‌లు ఈ Macను కనుగొని, ప్లే చేయడానికి దానికి సంగీతాన్ని పంపగలవు."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine เชื่อมต่อกับเซิร์ฟเวอร์เพลงและแชร์เครือข่ายที่คุณเพิ่ม บนเครือข่ายของคุณหรือผ่าน VPN หากคุณเปิดรีโมต โทรศัพท์และเบราว์เซอร์ที่คุณจับคู่ไว้ก็ควบคุมได้เช่นกัน หากคุณเปิด “เครื่องเล่นเครือข่าย” หรือ “เครื่องเล่น AirPlay” Vespertine จะค้นหาเครื่องเล่นเครือข่ายและตัวรับสัญญาณ AirPlay บนเครือข่ายของคุณ แล้วส่งเพลงที่คุณเล่นไปให้ หากคุณเปิด “รับจากแอปอื่น” แอปบนเครือข่ายของคุณจะค้นหา Mac เครื่องนี้และส่งเพลงมาให้เล่นได้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine, eklediğiniz müzik sunucularına ve ağ paylaşımlarına ağınızda veya bir VPN üzerinden bağlanır. Uzaktan Kumanda'yı açarsanız eşlediğiniz telefonlar ve tarayıcılar da onu denetleyebilir. Ağ Oynatıcıları'nı veya AirPlay Oynatıcıları'nı açarsanız ağınızdaki ağ oynatıcılarını ve AirPlay alıcılarını bulur ve çaldığınız müziği onlara gönderir. “Diğer Uygulamalardan Al” seçeneğini açarsanız ağınızdaki uygulamalar bu Mac’i bulabilir ve çalması için ona müzik gönderebilir."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine під’єднується до доданих вами музичних серверів і мережевих ресурсів у вашій мережі або через VPN. Якщо ввімкнути «Пульт», ним також зможуть керувати телефони й браузери, які ви під’єднаєте. Якщо ввімкнути «Мережеві програвачі» або «Програвачі AirPlay», він знаходить мережеві програвачі та приймачі AirPlay у вашій мережі й надсилає їм музику, яку ви відтворюєте. Якщо ввімкнути «Отримання з інших програм», програми у вашій мережі зможуть знайти цей Mac і надсилати йому музику для відтворення."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine آپ کے شامل کردہ میوزک سرورز اور نیٹ ورک شیئرز سے آپ کے نیٹ ورک پر یا VPN کے ذریعے منسلک ہوتا ہے۔ اگر آپ ریموٹ آن کریں تو آپ کے جوڑے گئے فون اور براؤزر بھی اسے کنٹرول کر سکتے ہیں۔ اگر آپ “نیٹ ورک پلیئرز” یا “AirPlay پلیئرز” آن کریں تو یہ آپ کے نیٹ ورک پر موجود نیٹ ورک پلیئرز اور AirPlay ریسیورز تلاش کرتا ہے اور جو موسیقی آپ چلاتے ہیں وہ انہیں بھیجتا ہے۔ اگر آپ ”دیگر ایپس سے وصول کریں“ آن کریں تو آپ کے نیٹ ورک کی ایپس اس Mac کو تلاش کر کے اسے چلانے کے لیے موسیقی بھیج سکتی ہیں۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine kết nối với các máy chủ nhạc và chia sẻ mạng mà bạn thêm vào, trên mạng của bạn hoặc qua VPN. Nếu bạn bật Điều khiển từ xa, các điện thoại và trình duyệt bạn ghép nối cũng có thể điều khiển ứng dụng. Nếu bạn bật Đầu phát mạng hoặc Đầu phát AirPlay, ứng dụng sẽ tìm các đầu phát mạng và bộ thu AirPlay trong mạng của bạn và gửi đến chúng nhạc bạn phát. Nếu bạn bật “Nhận từ ứng dụng khác”, các ứng dụng trong mạng của bạn có thể tìm thấy máy Mac này và gửi nhạc để máy phát."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine 會連接至你加入的音樂伺服器和網絡共享，無論是在你的網絡上或透過 VPN。如果你開啟「遙控」，你配對的手機和瀏覽器亦可以控制它。如果你開啟「網絡播放器」或「AirPlay 播放器」，它會尋找你網絡上的網絡播放器和 AirPlay 接收器，並將你播放的音樂傳送給它們。如果你開啟「從其他 App 接收」，你網絡上的 App 可以找到這部 Mac 並向它傳送要播放的音樂。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine 会连接到你添加的音乐服务器和网络共享，无论是在你的网络中还是通过 VPN。如果你打开“遥控”，你配对的手机和浏览器也可以控制它。如果你打开“网络播放器”或“AirPlay 播放器”，它会查找你网络中的网络播放器和 AirPlay 接收器，并将你播放的音乐发送给它们。如果你打开“从其他 App 接收”，你网络中的 App 可以找到这台 Mac 并向它发送要播放的音乐。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine 會連線至你加入的音樂伺服器和網路分享，無論是在你的網路上或透過 VPN。如果你開啟「遙控」，你配對的手機和瀏覽器也可以控制它。如果你開啟「網路播放器」或「AirPlay 播放器」，它會尋找你網路上的網路播放器和 AirPlay 接收器，並將你播放的音樂傳送給它們。如果你開啟「從其他 App 接收」，你網路上的 App 可以找到這部 Mac 並向它傳送要播放的音樂。"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "comment": "Privacy - Microphone Usage Description",
+      "localizations": {
+        "am": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine የድምፅ ግብዓትን የሚጠቀመው እርስዎ ለሚጀምሩት ብቻ ነው፦ የክፍል ልኬት የመለኪያ ማይክሮፎንዎን ይቀዳል፣ የloopback ሙከራው ምናባዊ loopback መሣሪያን ይቀዳል፣ እና Mac Sound Output መተግበሪያዎችዎ ወደ ያተሙት የድምፅ ማጉያ ቡድን የሚያጫውቱትን ተቀብሎ በቡድኑ ድምፅ ማጉያዎች ላይ ያጫውታል። ሌላ ምንም አይቀዳም።"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم Vespertine إدخال الصوت فقط لما تبدؤه أنت: يسجّل قياس الغرفة ميكروفون القياس، ويسجّل اختبار الحلقة جهاز حلقة افتراضيًا، ويستقبل مخرج صوت Mac ما تشغّله تطبيقاتك على مجموعة سماعات نشرتها ليشغّله على سماعات المجموعة. لا يُسجَّل أي شيء آخر."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine অডিও ইনপুট শুধু আপনি যা শুরু করেন তার জন্য ব্যবহার করে: রুম পরিমাপ আপনার পরিমাপ মাইক্রোফোন রেকর্ড করে, লুপব্যাক পরীক্ষা একটি ভার্চুয়াল লুপব্যাক ডিভাইস রেকর্ড করে, এবং Mac সাউন্ড আউটপুট আপনার প্রকাশিত স্পিকার গ্রুপে আপনার অ্যাপগুলো যা বাজায় তা গ্রহণ করে গ্রুপের স্পিকারে বাজায়। আর কিছু রেকর্ড করা হয় না।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine používá zvukový vstup jen pro to, co sami spustíte: měření místnosti nahrává měřicí mikrofon, test smyčky nahrává virtuální smyčkové zařízení a Zvukový výstup Macu přijímá to, co vaše aplikace přehrávají do zveřejněné skupiny reproduktorů, aby to přehrál na jejích reproduktorech. Nic jiného se nenahrává."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine bruger kun lydinput til det, du selv starter: en rummåling optager din målemikrofon, loopback-testen optager en virtuel loopback-enhed, og Mac-lydudgang modtager det, dine apps afspiller til en højttalergruppe, du har udgivet, og afspiller det på gruppens højttalere. Intet andet optages."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine nutzt den Audioeingang nur für das, was du startest: Eine Raummessung nimmt dein Messmikrofon auf, der Loopback-Test nimmt ein virtuelles Loopback-Gerät auf, und die Mac-Tonausgabe empfängt, was deine Apps an eine veröffentlichte Lautsprechergruppe senden, um es auf deren Lautsprechern abzuspielen. Sonst wird nichts aufgenommen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Vespertine χρησιμοποιεί την είσοδο ήχου μόνο για ό,τι ξεκινάτε εσείς: η μέτρηση χώρου ηχογραφεί το μικρόφωνο μέτρησης, η δοκιμή βρόχου ηχογραφεί μια εικονική συσκευή βρόχου και η Έξοδος ήχου Mac λαμβάνει ό,τι παίζουν οι εφαρμογές σας σε μια ομάδα ηχείων που δημοσιεύσατε, για να το παίξει στα ηχεία της. Τίποτα άλλο δεν ηχογραφείται."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine uses audio input only for what you start: a room measurement records your measurement microphone, the loopback test records a virtual loopback device, and Mac Sound Output receives what your apps play to a speaker group you published, to play it on the group's speakers. Nothing else is recorded."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine usa la entrada de audio solo para lo que tú inicias: una medición de la sala graba tu micrófono de medición, la prueba de bucle graba un dispositivo de bucle virtual y la Salida de sonido del Mac recibe lo que tus apps reproducen en un grupo de altavoces publicado para reproducirlo en sus altavoces. No se graba nada más."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine ورودی صدا را فقط برای کارهایی که خودتان شروع می‌کنید استفاده می‌کند: اندازه‌گیری اتاق میکروفون اندازه‌گیری را ضبط می‌کند، آزمون حلقه یک دستگاه حلقهٔ مجازی را ضبط می‌کند، و خروجی صدای Mac آنچه برنامه‌هایتان روی گروه بلندگوی منتشرشده پخش می‌کنند را دریافت می‌کند تا روی بلندگوهای گروه پخش کند. هیچ چیز دیگری ضبط نمی‌شود."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine käyttää äänituloa vain siihen, minkä itse käynnistät: huonemittaus tallentaa mittausmikrofonia, silmukkatesti tallentaa virtuaalista silmukkalaitetta ja Macin äänilähtö vastaanottaa sen, mitä apit toistavat julkaisemaasi kaiutinryhmään, ja toistaa sen ryhmän kaiuttimista. Mitään muuta ei tallenneta."
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ginagamit lang ng Vespertine ang audio input para sa sinisimulan mo: nire-record ng room measurement ang iyong measurement microphone, nire-record ng loopback test ang isang virtual loopback device, at tinatanggap ng Mac Sound Output ang pine-play ng iyong mga app sa isang speaker group na na-publish mo para i-play ito sa mga speaker ng grupo. Wala nang ibang nire-record."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine n’utilise l’entrée audio que pour ce que vous lancez : une mesure de la pièce enregistre votre micro de mesure, le test de bouclage enregistre un périphérique de bouclage virtuel, et la Sortie audio du Mac reçoit ce que vos apps jouent sur un groupe d’enceintes publié pour le jouer sur ses enceintes. Rien d’autre n’est enregistré."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine ઑડિયો ઇનપુટનો ઉપયોગ ફક્ત તમે શરૂ કરો તે માટે કરે છે: રૂમ માપન તમારો માપન માઇક્રોફોન રેકોર્ડ કરે છે, લૂપબૅક પરીક્ષણ વર્ચ્યુઅલ લૂપબૅક ઉપકરણ રેકોર્ડ કરે છે, અને Mac સાઉન્ડ આઉટપુટ તમારી ઍપ્સ તમે પ્રકાશિત કરેલા સ્પીકર જૂથ પર જે વગાડે તે મેળવીને જૂથના સ્પીકર પર વગાડે છે. બીજું કંઈ રેકોર્ડ થતું નથી."
+          }
+        },
+        "ha": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine yana amfani da shigar sauti ne kawai don abin da kuka fara: auna ɗaki yana naɗar makirufon aunawa, gwajin loopback yana naɗar na'urar loopback ta kama-da-wane, kuma Fitar Sautin Mac tana karɓar abin da manhajojinku ke kunnawa zuwa rukunin lasifika da kuka wallafa domin ta kunna shi a lasifikan rukunin. Ba a naɗar wani abu dabam."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "‏Vespertine משתמש בקלט שמע רק למה שאתם מפעילים: מדידת חדר מקליטה את מיקרופון המדידה, בדיקת הלולאה מקליטה התקן לולאה וירטואלי, ופלט הקול של ה‑Mac מקבל את מה שהיישומים שלכם מנגנים לקבוצת רמקולים שפרסמתם כדי לנגן אותו ברמקולים של הקבוצה. שום דבר אחר לא מוקלט."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine ऑडियो इनपुट का उपयोग केवल उसके लिए करता है जो आप शुरू करते हैं: रूम मापन आपके मापन माइक्रोफ़ोन को रिकॉर्ड करता है, लूपबैक परीक्षण एक वर्चुअल लूपबैक डिवाइस को रिकॉर्ड करता है, और Mac साउंड आउटपुट आपके ऐप्स द्वारा प्रकाशित स्पीकर समूह पर चलाई गई ध्वनि प्राप्त करके समूह के स्पीकर पर चलाता है। और कुछ भी रिकॉर्ड नहीं होता।"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Vespertine csak arra használja a hangbemenetet, amit te indítasz: a szobamérés a mérőmikrofont rögzíti, a visszacsatolási teszt egy virtuális loopback eszközt rögzít, a Mac hangkimenet pedig fogadja, amit az appjaid egy közzétett hangszórócsoportra játszanak, és lejátssza a csoport hangszóróin. Mást nem rögzít."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine menggunakan input audio hanya untuk yang Anda mulai: pengukuran ruangan merekam mikrofon pengukuran Anda, uji loopback merekam perangkat loopback virtual, dan Output Suara Mac menerima apa yang diputar app Anda ke grup speaker yang Anda terbitkan untuk memutarnya di speaker grup. Tidak ada hal lain yang direkam."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine usa l’ingresso audio solo per ciò che avvii tu: una misurazione della stanza registra il microfono di misura, il test di loopback registra un dispositivo loopback virtuale e l’Uscita audio del Mac riceve ciò che le tue app riproducono su un gruppo di altoparlanti pubblicato, per riprodurlo sui suoi altoparlanti. Nient’altro viene registrato."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertineがオーディオ入力を使うのは、あなたが開始した操作だけです。ルーム測定は測定用マイクを録音し、ループバックテストは仮想ループバックデバイスを録音し、Macのサウンド出力は公開したスピーカーグループにアプリが再生する音を受け取ってグループのスピーカーで再生します。それ以外は録音しません。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine ಆಡಿಯೋ ಇನ್‌ಪುಟ್ ಅನ್ನು ನೀವು ಪ್ರಾರಂಭಿಸುವುದಕ್ಕೆ ಮಾತ್ರ ಬಳಸುತ್ತದೆ: ಕೋಣೆ ಮಾಪನವು ನಿಮ್ಮ ಮಾಪನ ಮೈಕ್ರೊಫೋನ್ ಅನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡುತ್ತದೆ, ಲೂಪ್‌ಬ್ಯಾಕ್ ಪರೀಕ್ಷೆ ವರ್ಚುವಲ್ ಲೂಪ್‌ಬ್ಯಾಕ್ ಸಾಧನವನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡುತ್ತದೆ, ಮತ್ತು Mac ಸೌಂಡ್ ಔಟ್‌ಪುಟ್ ನಿಮ್ಮ ಆ್ಯಪ್‌ಗಳು ನೀವು ಪ್ರಕಟಿಸಿದ ಸ್ಪೀಕರ್ ಗುಂಪಿಗೆ ಪ್ಲೇ ಮಾಡುವುದನ್ನು ಸ್ವೀಕರಿಸಿ ಗುಂಪಿನ ಸ್ಪೀಕರ್‌ಗಳಲ್ಲಿ ಪ್ಲೇ ಮಾಡುತ್ತದೆ. ಬೇರೆ ಏನನ್ನೂ ರೆಕಾರ್ಡ್ ಮಾಡುವುದಿಲ್ಲ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine은 사용자가 시작한 작업에만 오디오 입력을 사용합니다. 룸 측정은 측정용 마이크를 녹음하고, 루프백 테스트는 가상 루프백 기기를 녹음하며, Mac 사운드 출력은 게시한 스피커 그룹에 앱이 재생하는 소리를 받아 그룹의 스피커로 재생합니다. 그 밖에는 아무것도 녹음하지 않습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "നിങ്ങൾ ആരംഭിക്കുന്നവയ്ക്കായി മാത്രമാണ് Vespertine ഓഡിയോ ഇൻപുട്ട് ഉപയോഗിക്കുന്നത്: റൂം അളക്കൽ നിങ്ങളുടെ അളക്കൽ മൈക്രോഫോൺ റെക്കോർഡ് ചെയ്യുന്നു, ലൂപ്പ്ബാക്ക് പരിശോധന ഒരു വെർച്വൽ ലൂപ്പ്ബാക്ക് ഉപകരണം റെക്കോർഡ് ചെയ്യുന്നു, Mac സൗണ്ട് ഔട്ട്‌പുട്ട് നിങ്ങൾ പ്രസിദ്ധീകരിച്ച സ്പീക്കർ ഗ്രൂപ്പിലേക്ക് ആപ്പുകൾ പ്ലേ ചെയ്യുന്നത് സ്വീകരിച്ച് ഗ്രൂപ്പിന്റെ സ്പീക്കറുകളിൽ പ്ലേ ചെയ്യുന്നു. മറ്റൊന്നും റെക്കോർഡ് ചെയ്യുന്നില്ല."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine ऑडिओ इनपुट फक्त तुम्ही सुरू केलेल्या गोष्टींसाठी वापरते: खोली मापन तुमचा मापन मायक्रोफोन रेकॉर्ड करते, लूपबॅक चाचणी आभासी लूपबॅक डिव्हाइस रेकॉर्ड करते, आणि Mac साउंड आउटपुट तुमची अ‍ॅप्स तुम्ही प्रकाशित केलेल्या स्पीकर गटावर जे वाजवतात ते घेऊन गटाच्या स्पीकरवर वाजवते. इतर काहीही रेकॉर्ड होत नाही."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine menggunakan input audio hanya untuk perkara yang anda mulakan: pengukuran bilik merakam mikrofon pengukuran anda, ujian gelung balik merakam peranti gelung balik maya, dan Output Bunyi Mac menerima apa yang dimainkan oleh app anda ke kumpulan pembesar suara yang anda terbitkan untuk memainkannya pada pembesar suara kumpulan itu. Tiada perkara lain dirakam."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine bruker lydinngang bare til det du selv starter: en rommåling tar opp målemikrofonen din, loopback-testen tar opp en virtuell loopback-enhet, og Mac-lydutgang mottar det appene dine spiller til en høyttalergruppe du har publisert, og spiller det på gruppens høyttalere. Ingenting annet tas opp."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine gebruikt de audio-invoer alleen voor wat je zelf start: een ruimtemeting neemt je meetmicrofoon op, de loopbacktest neemt een virtueel loopbackapparaat op en Mac-geluidsuitvoer ontvangt wat je apps afspelen op een gepubliceerde luidsprekergroep, om het op de luidsprekers van de groep af te spelen. Verder wordt niets opgenomen."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine ਆਡੀਓ ਇਨਪੁਟ ਸਿਰਫ਼ ਉਸ ਲਈ ਵਰਤਦਾ ਹੈ ਜੋ ਤੁਸੀਂ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋ: ਕਮਰੇ ਦਾ ਮਾਪ ਤੁਹਾਡੇ ਮਾਪ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਨੂੰ ਰਿਕਾਰਡ ਕਰਦਾ ਹੈ, ਲੂਪਬੈਕ ਟੈਸਟ ਇੱਕ ਵਰਚੁਅਲ ਲੂਪਬੈਕ ਡਿਵਾਈਸ ਨੂੰ ਰਿਕਾਰਡ ਕਰਦਾ ਹੈ, ਅਤੇ Mac ਸਾਊਂਡ ਆਉਟਪੁੱਟ ਤੁਹਾਡੀਆਂ ਐਪਾਂ ਵੱਲੋਂ ਤੁਹਾਡੇ ਪ੍ਰਕਾਸ਼ਿਤ ਸਪੀਕਰ ਸਮੂਹ ਤੇ ਚਲਾਈ ਆਵਾਜ਼ ਲੈ ਕੇ ਸਮੂਹ ਦੇ ਸਪੀਕਰਾਂ ਤੇ ਚਲਾਉਂਦਾ ਹੈ। ਹੋਰ ਕੁਝ ਵੀ ਰਿਕਾਰਡ ਨਹੀਂ ਹੁੰਦਾ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine używa wejścia audio tylko do tego, co sam uruchomisz: pomiar pomieszczenia nagrywa mikrofon pomiarowy, test pętli nagrywa wirtualne urządzenie pętli, a Wyjście dźwięku Maca odbiera to, co aplikacje odtwarzają na opublikowanej grupie głośników, i odtwarza to na jej głośnikach. Nic innego nie jest nagrywane."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Vespertine usa a entrada de áudio só para o que você inicia: uma medição da sala grava seu microfone de medição, o teste de loopback grava um dispositivo de loopback virtual e a Saída de som do Mac recebe o que seus apps tocam em um grupo de alto-falantes publicado para tocá-lo nos alto-falantes do grupo. Nada mais é gravado."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Vespertine usa a entrada de áudio apenas para o que inicia: uma medição da sala grava o seu microfone de medição, o teste de loopback grava um dispositivo de loopback virtual e a Saída de som do Mac recebe o que as suas apps reproduzem num grupo de colunas publicado para o reproduzir nas colunas do grupo. Nada mais é gravado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine folosește intrarea audio doar pentru ce pornești tu: o măsurare a camerei înregistrează microfonul de măsurare, testul de buclă înregistrează un dispozitiv de buclă virtual, iar Ieșirea de sunet Mac primește ce redau aplicațiile tale pe un grup de difuzoare publicat, pentru a-l reda pe difuzoarele grupului. Nimic altceva nu este înregistrat."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine använder ljudingången bara för det du själv startar: en rumsmätning spelar in din mätmikrofon, loopback-testet spelar in en virtuell loopback-enhet och Mac-ljudutgång tar emot det dina appar spelar till en högtalargrupp du har publicerat och spelar upp det i gruppens högtalare. Inget annat spelas in."
+          }
+        },
+        "sw": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine hutumia ingizo la sauti kwa unachoanzisha tu: kipimo cha chumba hurekodi maikrofoni yako ya kupimia, jaribio la loopback hurekodi kifaa pepe cha loopback, na Toleo la Sauti la Mac hupokea kile programu zako zinachocheza kwa kikundi cha spika ulichochapisha ili kukicheza kwenye spika za kikundi. Hakuna kingine kinachorekodiwa."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நீங்கள் தொடங்குவதற்கு மட்டுமே Vespertine ஆடியோ உள்ளீட்டைப் பயன்படுத்துகிறது: அறை அளவீடு உங்கள் அளவீட்டு மைக்ரோஃபோனைப் பதிவுசெய்கிறது, லூப்பேக் சோதனை ஒரு மெய்நிகர் லூப்பேக் சாதனத்தைப் பதிவுசெய்கிறது, Mac ஒலி வெளியீடு நீங்கள் வெளியிட்ட ஸ்பீக்கர் குழுவுக்கு உங்கள் ஆப்ஸ் இயக்குவதைப் பெற்று குழுவின் ஸ்பீக்கர்களில் இயக்குகிறது. வேறு எதுவும் பதிவுசெய்யப்படுவதில்லை."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీరు ప్రారంభించే వాటికి మాత్రమే Vespertine ఆడియో ఇన్‌పుట్‌ను ఉపయోగిస్తుంది: గది కొలత మీ కొలత మైక్రోఫోన్‌ను రికార్డ్ చేస్తుంది, లూప్‌బ్యాక్ పరీక్ష వర్చువల్ లూప్‌బ్యాక్ పరికరాన్ని రికార్డ్ చేస్తుంది, మరియు Mac సౌండ్ అవుట్‌పుట్ మీరు ప్రచురించిన స్పీకర్ సమూహానికి మీ యాప్‌లు ప్లే చేసేదాన్ని స్వీకరించి సమూహ స్పీకర్లలో ప్లే చేస్తుంది. మరేదీ రికార్డ్ కాదు."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine ใช้อินพุตเสียงเฉพาะสิ่งที่คุณเริ่มเองเท่านั้น: การวัดห้องจะบันทึกไมโครโฟนวัดเสียงของคุณ การทดสอบลูปแบ็กจะบันทึกอุปกรณ์ลูปแบ็กเสมือน และเอาต์พุตเสียงของ Mac จะรับเสียงที่แอปของคุณเล่นไปยังกลุ่มลำโพงที่คุณเผยแพร่ เพื่อเล่นบนลำโพงของกลุ่ม ไม่มีการบันทึกสิ่งอื่น"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine ses girişini yalnızca sizin başlattığınız işler için kullanır: oda ölçümü ölçüm mikrofonunuzu kaydeder, geri döngü testi sanal bir geri döngü aygıtını kaydeder ve Mac Ses Çıkışı, uygulamalarınızın yayımladığınız bir hoparlör grubuna çaldığını alıp grubun hoparlörlerinde çalar. Başka hiçbir şey kaydedilmez."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine використовує аудіовхід лише для того, що ви запускаєте: вимірювання кімнати записує ваш вимірювальний мікрофон, тест петлі записує віртуальний петльовий пристрій, а Звуковий вихід Mac отримує те, що ваші програми відтворюють на опублікованій групі динаміків, щоб відтворити це на її динаміках. Більше нічого не записується."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine آڈیو اِن پُٹ صرف اُن کاموں کے لیے استعمال کرتا ہے جو آپ شروع کریں: کمرے کی پیمائش آپ کا پیمائشی مائیکروفون ریکارڈ کرتی ہے، لوپ بیک ٹیسٹ ایک ورچوئل لوپ بیک ڈیوائس ریکارڈ کرتا ہے، اور Mac ساؤنڈ آؤٹ پُٹ وہ آواز وصول کرتا ہے جو آپ کی ایپس آپ کے شائع کردہ اسپیکر گروپ پر چلاتی ہیں تاکہ اسے گروپ کے اسپیکرز پر چلائے۔ اور کچھ ریکارڈ نہیں ہوتا۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine chỉ dùng đầu vào âm thanh cho những gì bạn bắt đầu: đo phòng ghi âm micrô đo của bạn, kiểm tra loopback ghi âm một thiết bị loopback ảo, và Đầu ra âm thanh Mac nhận những gì ứng dụng của bạn phát tới một nhóm loa bạn đã công bố để phát trên loa của nhóm. Không ghi âm gì khác."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine 只會為你開始的操作使用音訊輸入：房間量測會錄製你的量測咪高峰，迴送測試會錄製虛擬迴送裝置，而 Mac 聲音輸出會接收你的 App 向你發佈的喇叭組播放的聲音，並在該組的喇叭上播放。除此之外不會錄製任何內容。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine 仅在你启动的操作中使用音频输入：房间测量会录制你的测量麦克风，回环测试会录制虚拟回环设备，Mac 声音输出会接收你的 App 向你发布的扬声器组播放的声音，并在该组的扬声器上播放。不会录制其他任何内容。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vespertine 只會為你開始的操作使用音訊輸入：房間測量會錄製你的測量麥克風，迴送測試會錄製虛擬迴送裝置，而 Mac 聲音輸出會接收你的 App 向你發布的揚聲器組播放的聲音，並在該組的揚聲器上播放。除此之外不會錄製任何內容。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

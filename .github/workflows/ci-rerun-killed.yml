@@ -1,0 +1,51 @@
+# Runs a CI run's failed jobs once more when a job failed only because its runner went away under it.
+#
+# The project's own Macs take CI jobs, and one of them is a laptop: its runner is stopped the moment the lid closes or
+# the charger comes out. GitHub does not hand a job whose runner stopped to another runner; it marks the job failed
+# (annotated "Process completed with exit code 143", or "The operation was canceled" with "The runner has received a
+# shutdown signal" in its log, or "lost communication with the server" when the machine just went), and on main that is a
+# red commit and a red badge with nothing wrong in the code.
+#
+# So when a CI run ends in failure, scripts/ci-rerun-killed.py waits until the run and all its jobs are completed, then
+# looks at the failed jobs' annotations and, where it needs to, their logs (fetched again if not there yet). If one of
+# them was stopped that way, the run's failed jobs (and the jobs that needed them) are run again. Its tests:
+# scripts/test-ci-rerun-killed.py.
+#
+# A run again keeps the runner labels the first attempt chose. The jobs that asked for "vespertine" are taken by
+# whichever Mac is free; the engine job asks for "vespertine-fast" (the fast Mac only), so when it is the fast Mac that
+# went away, the job waits for that Mac to come back, however idle the other one is. The script says so in the log.
+#
+# Once per run only: a second attempt that fails stays failed, whatever the reason. A run with no such job is
+# left alone, so a real test failure is never retried. Only the script from the default branch is run here (the
+# checkout is the default branch, never the run's own code), and nothing from the run is executed.
+name: CI, again when a runner went away
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  rerun:
+    name: Run the failed jobs again if a runner went away
+    if: ${{ github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.run_attempt == 1 }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read   # to check out the script (the default branch's, not the run's)
+      actions: write   # to run the failed jobs again
+      checks: read     # to read the failed jobs' annotations
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      RUN: ${{ github.event.workflow_run.id }}
+      ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts/ci-rerun-killed.py
+      - name: Look for a job whose runner went away, and run the failed jobs again
+        run: python3 scripts/ci-rerun-killed.py
