@@ -302,7 +302,7 @@ jobs:
           test -f "$app/Contents/Resources/Licenses/FFmpeg-LGPL-2.1.txt" && test -f "$app/Contents/Resources/Licenses/SFBAudioEngine-ACKNOWLEDGMENTS.md"
           ditto -c -k --sequesterRsrc --keepParent "$app" build/Vespertine-macOS-Release.zip
       - name: Upload Vespertine.app artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Vespertine-macOS-Release
           path: build/Vespertine-macOS-Release.zip
