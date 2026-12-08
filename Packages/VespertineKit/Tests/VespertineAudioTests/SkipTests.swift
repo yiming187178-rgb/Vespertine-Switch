@@ -18,6 +18,7 @@ struct SkipTests {
             switch command {
             case .play(let item): "play \(items.firstIndex(of: item) ?? -1)"
             case .pause: "pause"
+            case .pauseAndPark: "pauseAndPark"
             case .resume: "resume"
             case .stop: "stop"
             case .seek(let s): "seek \(Int(s))"
